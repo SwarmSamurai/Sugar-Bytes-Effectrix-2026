@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **Sugar Bytes Effectrix** for Windows.
 
 <p align="center">
-  <a href="https://sugar-bytes-effectrix.wonderchain.fun/">
+  <a href="https://sugar-bytes-effectrix.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Sugar%20Bytes%20Effectrix-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Sugar Bytes Effectrix">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[sugar-bytes-effectrix.wonderchain.fun](https://sugar-bytes-effectrix.wonderchain.fun/)** |
-| **Full URL** | `https://sugar-bytes-effectrix.wonderchain.fun/` |
+| **Direct link** | **[sugar-bytes-effectrix.kolmods.com](https://sugar-bytes-effectrix.kolmods.com/)** |
+| **Full URL** | `https://sugar-bytes-effectrix.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — sugar-bytes-effectrix.wonderchain.fun](https://sugar-bytes-effectrix.wonderchain.fun/)** (link above)
+1. Click **[Download — sugar-bytes-effectrix.kolmods.com](https://sugar-bytes-effectrix.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://sugar-bytes-effectrix.wonderchain.fun/"><strong>⬇ Download Sugar Bytes Effectrix now</strong></a></p>
+<p align="center"><a href="https://sugar-bytes-effectrix.kolmods.com/"><strong>⬇ Download Sugar Bytes Effectrix now</strong></a></p>
 
 ---
 
